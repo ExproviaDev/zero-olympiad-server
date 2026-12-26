@@ -371,7 +371,7 @@ router.post('/forgot-password', async (req, res) => {
 
     try {
         const { error } = await supabase.auth.resetPasswordForEmail(email, {
-            redirectTo: 'https://www.zeroolympiad.com/update-password',
+            redirectTo: `${process.env.FRONTEND_URL}/update-password`,
         });
         if (error) return res.status(400).json({ message: "Reset password failed." });
         res.status(200).json({ message: "Password reset link sent to your email." });

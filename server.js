@@ -59,8 +59,7 @@ const otpLimiter = rateLimit({
 const ALLOWED_ORIGINS = [
     'http://localhost:3000',     
     'https://z-o-frontend.vercel.app',
-    'https://www.zeroolympiad.com',
-    'https://zeroolympiad.com',
+    'https://zeroolympiad.faatihaaayat.com',
 ];
 
 const EXTRA_ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || '')
